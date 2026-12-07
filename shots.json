@@ -1,0 +1,22 @@
+[
+  {
+    "file": "1-action.jpg",
+    "name": "action",
+    "query": "?shot=action&seed=7"
+  },
+  {
+    "file": "2-title.jpg",
+    "name": "title",
+    "query": "?shot=title&seed=7"
+  },
+  {
+    "file": "3-goal.jpg",
+    "name": "goal",
+    "query": "?shot=goal&seed=7"
+  },
+  {
+    "file": "4-fulltime.jpg",
+    "name": "fulltime",
+    "query": "?shot=fulltime&seed=7"
+  }
+]
